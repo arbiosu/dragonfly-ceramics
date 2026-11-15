@@ -13,7 +13,7 @@ function LandinPageVideo() {
         className='h-full w-full object-cover'
       >
         <source
-          src={`${process.env.NEXT_PUBLIC_SUPABASE_URL!}/storage/v1/object/public/content/videos/df-video-compressed.mp4`}
+          src={`${process.env.NEXT_PUBLIC_SUPABASE_URL!}/storage/v1/object/public/content/videos/holidays-df-compressed-2.mp4`}
           type='video/mp4'
         />
         Your browser does not support the video tag.

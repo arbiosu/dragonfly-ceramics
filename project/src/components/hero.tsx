@@ -6,8 +6,8 @@ export default function Hero() {
     <section className='grid min-h-screen grid-cols-2 items-center tracking-[-0.04em] text-black'>
       <div className='col-span-2 row-start-1 p-8'>
         <h1 className='-space-y-4 text-6xl md:text-8xl xl:text-9xl'>
-          <span className='block tracking-[-0.04em]'>crafted</span>
-          <span className='block tracking-[-0.04em]'>with love</span>
+          <span className='block tracking-[-0.04em]'>more</span>
+          <span className='block tracking-[-0.04em]'>the merrier</span>
         </h1>
         <div>
           <Image
@@ -30,14 +30,15 @@ export default function Hero() {
         </div>
       </div>
       <div className='col-span-2 row-start-2 xl:row-start-1'>
-        <div className='relative -z-10 flex justify-end'>
+        <div className='relative -z-10 flex '>
           <Image
-            src='/hero-new.jpeg'
+            src='/holidays-df.png'
             width={1000}
             height={1000}
             alt='Dragonfly Ceramics Bowl - Handcrafted pottery'
             unoptimized
             priority
+            className='justify-end'
           />
         </div>
       </div>
